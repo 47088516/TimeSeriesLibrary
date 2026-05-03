@@ -2,7 +2,6 @@
 
 This project includes a series of implementations of cutting-edge deep learning models for time series analysis. Built primarily on the PyTorch framework, it supports a variety of tasks, including long-term and short-term forecasting, data interpolation, anomaly detection, and classification.
 
-## 📂 Project Structure
 
 ## 🚀 Model Overview
 
